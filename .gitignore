@@ -1,0 +1,13 @@
+# 屏蔽所有数据文件
+*.csv
+*.xlsx
+*.xls
+data/
+
+# 屏蔽 Python 缓存和环境
+__pycache__/
+*.pyc
+.env
+.venv
+env/
+.DS_Store
